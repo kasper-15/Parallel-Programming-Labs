@@ -1,7 +1,9 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\Lab1",
+    "\\Lab2"
   ],
-  "SelectedNode": "\\verify.py",
+  "SelectedNode": "\\Lab2\\matrix_omp.cpp",
   "PreviewInSolutionExplorer": false
 }
