@@ -2,8 +2,10 @@
   "ExpandedNodes": [
     "",
     "\\Lab1",
-    "\\Lab2"
+    "\\Lab2",
+    "\\Lab5",
+    "\\Lab5\\asst1"
   ],
-  "SelectedNode": "\\Lab2\\matrix_omp.cpp",
+  "SelectedNode": "\\Lab5\\asst1",
   "PreviewInSolutionExplorer": false
 }

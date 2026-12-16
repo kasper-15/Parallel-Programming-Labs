@@ -1,0 +1,28 @@
+--- Size: 400, Processes: 1 ---
+Time: 156.45 ms
+--- Size: 400, Processes: 2 ---
+Time: 79.3409 ms
+--- Size: 400, Processes: 4 ---
+Time: 40.9238 ms
+--- Size: 400, Processes: 8 ---
+--- Size: 800, Processes: 1 ---
+Time: 4099.9 ms
+--- Size: 800, Processes: 2 ---
+Time: 2055.37 ms
+--- Size: 800, Processes: 4 ---
+Time: 1039.17 ms
+--- Size: 800, Processes: 8 ---
+--- Size: 1200, Processes: 1 ---
+Time: 11867.5 ms
+--- Size: 1200, Processes: 2 ---
+Time: 7234.05 ms
+--- Size: 1200, Processes: 4 ---
+Time: 3613.15 ms
+--- Size: 1200, Processes: 8 ---
+--- Size: 1600, Processes: 1 ---
+Time: 36075.6 ms
+--- Size: 1600, Processes: 2 ---
+Time: 18111.4 ms
+--- Size: 1600, Processes: 4 ---
+Time: 9011.16 ms
+--- Size: 1600, Processes: 8 ---
